@@ -1,7 +1,7 @@
 <!-- Archive copy, not the shop's own page. -->
 > Archive copy of https://713maker.com/en/ft-5/64-ft-5-individual-frame-bracket.html from 2026-12-24. Text and pictures belong to 713 Maker.
 
-# FT-5 individual  frame bracket - 713maker.com
+# FT-5 individual frame bracket - 713maker.com
 
 ![FT-5 individual  frame bracket.  Sold individually](../../../pictures/315/ft-5-individual-frame-bracket.jpg "FT-5 individual  frame bracket.  Sold individually")
 

@@ -1,7 +1,7 @@
 <!-- Archive copy, not the shop's own page. -->
 > Archive copy of https://713maker.com/gb/jubilee/100-jubilee-magnetic-heated-bed.html from 2026-12-24. Text and pictures belong to 713 Maker.
 
-# Jubilee magnetic heated bed -   NEW VERSION - 713maker.com
+# Jubilee magnetic heated bed - NEW VERSION - 713maker.com
 
 ![	Jubilee magnetic heated bed - Standard version](../../../pictures/723/jubilee-magnetic-heated-bed.jpg "	Jubilee magnetic heated bed - Standard version")
 

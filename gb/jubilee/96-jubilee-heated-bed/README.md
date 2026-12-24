@@ -1,7 +1,7 @@
 <!-- Archive copy, not the shop's own page. -->
 > Archive copy of https://713maker.com/gb/jubilee/96-jubilee-heated-bed.html from 2026-12-24. Text and pictures belong to 713 Maker.
 
-# Jubilee Heated bed -   NEW VERSION - 713maker.com
+# Jubilee Heated bed - NEW VERSION - 713maker.com
 
 ![Jubilee Heated bed](../../../pictures/718/jubilee-heated-bed.jpg "Jubilee Heated bed")
 
