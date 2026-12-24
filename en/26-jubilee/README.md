@@ -9,11 +9,11 @@ Custom CNC milled products for the Jubilee printer.
 
 # Jubilee There are 2 products.
 
-* [![	Jubilee magnetic heated bed - Standard version](../../pictures/723/jubilee-magnetic-heated-bed.jpg "	Jubilee magnetic heated bed - Standard version")](https://713maker.com/en/jubilee/100-jubilee-magnetic-heated-bed.html "Jubilee magnetic heated bed -   NEW VERSION")
+* [![	Jubilee magnetic heated bed - Standard version](../../pictures/723/jubilee-magnetic-heated-bed.jpg "	Jubilee magnetic heated bed - Standard version")](../jubilee/100-jubilee-magnetic-heated-bed/index.html "Jubilee magnetic heated bed -   NEW VERSION")
 
   $170.00
 
-  ##### [Jubilee magnetic heated bed - NEW VERSION](https://713maker.com/en/jubilee/100-jubilee-magnetic-heated-bed.html "Jubilee magnetic heated bed - NEW VERSION")
+  ##### [Jubilee magnetic heated bed - NEW VERSION](../jubilee/100-jubilee-magnetic-heated-bed/index.html "Jubilee magnetic heated bed - NEW VERSION")
 
   We are temporally suspending sales of some items until we have the needed stock on hand once again. 
   NEW VERSION 
@@ -23,11 +23,11 @@ Custom CNC milled products for the Jubilee printer.
   Please be sure to read the important notes in the...
 
   $170.00
-* [![Jubilee Heated bed](../../pictures/718/jubilee-heated-bed.jpg "Jubilee Heated bed")](https://713maker.com/en/jubilee/96-jubilee-heated-bed.html "Jubilee Heated bed -   NEW VERSION")
+* [![Jubilee Heated bed](../../pictures/718/jubilee-heated-bed.jpg "Jubilee Heated bed")](../jubilee/96-jubilee-heated-bed/index.html "Jubilee Heated bed -   NEW VERSION")
 
   $70.00
 
-  ##### [Jubilee Heated bed - NEW VERSION](https://713maker.com/en/jubilee/96-jubilee-heated-bed.html "Jubilee Heated bed - NEW VERSION")
+  ##### [Jubilee Heated bed - NEW VERSION](../jubilee/96-jubilee-heated-bed/index.html "Jubilee Heated bed - NEW VERSION")
 
     NEW VERSION
   Custom milled cast aluminum heated bed platform for the Jubilee printer.

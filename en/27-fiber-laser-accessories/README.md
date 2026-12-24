@@ -29,13 +29,13 @@ Custom CNC milled fiber laser accessories
   $150.00
 
   In Stock
-* [![Self-Centering Thin Material Vice for Fiber Lasers](../../pictures/1230/self-centering-thin-material-vice-for-fiber-lasers.jpg "Self-Centering Thin Material Vice for Fiber Lasers")](https://713maker.com/en/fiber-laser-accessories/170-self-centering-thin-material-vice-for-fiber-lasers.html "Self-Centering Thin Material Vice for Fiber Lasers")
+* [![Self-Centering Thin Material Vice for Fiber Lasers](../../pictures/1230/self-centering-thin-material-vice-for-fiber-lasers.jpg "Self-Centering Thin Material Vice for Fiber Lasers")](../fiber-laser-accessories/170-self-centering-thin-material-vice-for-fiber-lasers/index.html "Self-Centering Thin Material Vice for Fiber Lasers")
 
   $175.00
 
   In Stock
 
-  ##### [Self-Centering Thin Material Vice for...](https://713maker.com/en/fiber-laser-accessories/170-self-centering-thin-material-vice-for-fiber-lasers.html "Self-Centering Thin Material Vice for Fiber Lasers")
+  ##### [Self-Centering Thin Material Vice for...](../fiber-laser-accessories/170-self-centering-thin-material-vice-for-fiber-lasers/index.html "Self-Centering Thin Material Vice for Fiber Lasers")
 
   Self-Centering Thin Material Vice for Fiber Lasers
   The Self-Centering Thin Material Vice ensures consistently perfect material alignment with self-centering jaws, reducing setup time and improving cutting accuracy. Made from durable 6061 aluminum and featuring smooth linear bearings, this vice provides reliable, high-precision performance.
@@ -43,26 +43,26 @@ Custom CNC milled fiber laser accessories
   $175.00
 
   In Stock
-* [![Fiber Laser - Individual low profile screws](../../pictures/1047/fiber-laser-individual-low-profile-screws.jpg "Fiber Laser - Individual low profile screws")](https://713maker.com/en/fiber-laser-accessories/148-fiber-laser-individual-low-profile-screws.html "Fiber Laser - Individual low profile screws")
+* [![Fiber Laser - Individual low profile screws](../../pictures/1047/fiber-laser-individual-low-profile-screws.jpg "Fiber Laser - Individual low profile screws")](../fiber-laser-accessories/148-fiber-laser-individual-low-profile-screws/index.html "Fiber Laser - Individual low profile screws")
 
   $0.45
 
   In Stock
 
-  ##### [Fiber Laser - Individual low profile screws](https://713maker.com/en/fiber-laser-accessories/148-fiber-laser-individual-low-profile-screws.html "Fiber Laser - Individual low profile screws")
+  ##### [Fiber Laser - Individual low profile screws](../fiber-laser-accessories/148-fiber-laser-individual-low-profile-screws/index.html "Fiber Laser - Individual low profile screws")
 
   Individual low profile screws compatible with our low profile Fiber Laser Fixture Set.
 
   $0.45
 
   In Stock
-* [![Fiber Laser Metal Wallet Fixture (wallet not included)](../../pictures/929/fiber-laser-metal-wallet-fixture.jpg "Fiber Laser Metal Wallet Fixture (wallet not included)")](https://713maker.com/en/fiber-laser-accessories/135-fiber-laser-metal-wallet-fixture.html "Fiber Laser Metal Wallet Fixture")
+* [![Fiber Laser Metal Wallet Fixture (wallet not included)](../../pictures/929/fiber-laser-metal-wallet-fixture.jpg "Fiber Laser Metal Wallet Fixture (wallet not included)")](../fiber-laser-accessories/135-fiber-laser-metal-wallet-fixture/index.html "Fiber Laser Metal Wallet Fixture")
 
   $15.00
 
   In Stock
 
-  ##### [Fiber Laser Metal Wallet Fixture](https://713maker.com/en/fiber-laser-accessories/135-fiber-laser-metal-wallet-fixture.html "Fiber Laser Metal Wallet Fixture")
+  ##### [Fiber Laser Metal Wallet Fixture](../fiber-laser-accessories/135-fiber-laser-metal-wallet-fixture/index.html "Fiber Laser Metal Wallet Fixture")
 
   Custom milled full metal fixture / jig specifically for metal wallets. 
   This kit allows for repeatable alignment of metal wallets on your fiber laser bed.
@@ -70,13 +70,13 @@ Custom CNC milled fiber laser accessories
   $15.00
 
   In Stock
-* [![Fiber Laser Business Card Fixture](../../pictures/828/fiber-laser-business-card-fixture.jpg "Fiber Laser Business Card Fixture")](https://713maker.com/en/fiber-laser-accessories/126-fiber-laser-business-card-fixture.html "Fiber Laser Business Card Fixture")
+* [![Fiber Laser Business Card Fixture](../../pictures/828/fiber-laser-business-card-fixture.jpg "Fiber Laser Business Card Fixture")](../fiber-laser-accessories/126-fiber-laser-business-card-fixture/index.html "Fiber Laser Business Card Fixture")
 
   $15.00
 
   In Stock
 
-  ##### [Fiber Laser Business Card Fixture](https://713maker.com/en/fiber-laser-accessories/126-fiber-laser-business-card-fixture.html "Fiber Laser Business Card Fixture")
+  ##### [Fiber Laser Business Card Fixture](../fiber-laser-accessories/126-fiber-laser-business-card-fixture/index.html "Fiber Laser Business Card Fixture")
 
   Custom milled full metal fixture / jig specifically for business cards. 
   This kit allows for repeatable alignment of business cards on your fiber laser bed.
@@ -84,13 +84,13 @@ Custom CNC milled fiber laser accessories
   $15.00
 
   In Stock
-* [![Fiber Laser Fixture Set - low profile](../../pictures/799/fiber-laser-fixture-set-low-profile.jpg "Fiber Laser Fixture Set - low profile")](https://713maker.com/en/fiber-laser-accessories/123-fiber-laser-fixture-set-low-profile.html "Fiber Laser Fixture Set - low profile")
+* [![Fiber Laser Fixture Set - low profile](../../pictures/799/fiber-laser-fixture-set-low-profile.jpg "Fiber Laser Fixture Set - low profile")](../fiber-laser-accessories/123-fiber-laser-fixture-set-low-profile/index.html "Fiber Laser Fixture Set - low profile")
 
   $30.00
 
   Out of stock
 
-  ##### [Fiber Laser Fixture Set - low profile](https://713maker.com/en/fiber-laser-accessories/123-fiber-laser-fixture-set-low-profile.html "Fiber Laser Fixture Set - low profile")
+  ##### [Fiber Laser Fixture Set - low profile](../fiber-laser-accessories/123-fiber-laser-fixture-set-low-profile/index.html "Fiber Laser Fixture Set - low profile")
 
   Custom milled full metal fixture / jig kit. 
   This kit allows for repeatable alignment of objects on your fiber laser bed.
@@ -98,9 +98,9 @@ Custom CNC milled fiber laser accessories
   $30.00
 
   Out of stock
-* [![Fiber Laser Fixture Set](../../pictures/628/fiber-laser-fixture-set.jpg "Fiber Laser Fixture Set")](https://713maker.com/en/fiber-laser-accessories/102-fiber-laser-fixture-set.html "Fiber Laser Fixture Set")
+* [![Fiber Laser Fixture Set](../../pictures/628/fiber-laser-fixture-set.jpg "Fiber Laser Fixture Set")](../fiber-laser-accessories/102-fiber-laser-fixture-set/index.html "Fiber Laser Fixture Set")
 
-  ##### [Fiber Laser Fixture Set](https://713maker.com/en/fiber-laser-accessories/102-fiber-laser-fixture-set.html "Fiber Laser Fixture Set")
+  ##### [Fiber Laser Fixture Set](../fiber-laser-accessories/102-fiber-laser-fixture-set/index.html "Fiber Laser Fixture Set")
 
   This product has been replaced by our low profile set.
   Click HERE to see the replacement set.

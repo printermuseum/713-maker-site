@@ -9,4 +9,4 @@ List of pages in Home:
 
 * [Shipping / Returns](../../1-shipping-returns/index.html)
 * [About us](../../4-about-us/index.html)
-* [Services](https://713maker.com/en/content/5-Our-services)
+* [Services](../../5-Our-services/index.html)

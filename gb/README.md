@@ -132,13 +132,13 @@
   $350.00
 
   In Stock
-* [![Railcore II ZL series - J12 ultralight hot end mount](../pictures/440/railcore-ii-zl-series-j12-ultralight-hot-end-mount.jpg "Railcore II ZL series - J12 ultralight hot end mount")](https://713maker.com/gb/railcore/81-railcore-ii-zl-series-j12-ultralight-hot-end-mount.html "Railcore II ZL series - J12 ultralight hot end mount")
+* [![Railcore II ZL series - J12 ultralight hot end mount](../pictures/440/railcore-ii-zl-series-j12-ultralight-hot-end-mount.jpg "Railcore II ZL series - J12 ultralight hot end mount")](railcore/81-railcore-ii-zl-series-j12-ultralight-hot-end-mount/index.html "Railcore II ZL series - J12 ultralight hot end mount")
 
   $25.00
 
   Out of stock
 
-  ##### [Railcore II ZL series - J12 ultralight hot...](https://713maker.com/gb/railcore/81-railcore-ii-zl-series-j12-ultralight-hot-end-mount.html "Railcore II ZL series - J12 ultralight hot end mount")
+  ##### [Railcore II ZL series - J12 ultralight hot...](railcore/81-railcore-ii-zl-series-j12-ultralight-hot-end-mount/index.html "Railcore II ZL series - J12 ultralight hot end mount")
 
   Ultralight full metal hot end mount for the Railcore II ZL series of printers.
   This mount fits the J12 hot end.
@@ -146,13 +146,13 @@
   $25.00
 
   Out of stock
-* [![Railcore II ZL series motor mounts](../pictures/151/railcore-ii-zl-series-motor-mounts.jpg "Railcore II ZL series motor mounts")](https://713maker.com/gb/railcore/28-railcore-ii-zl-series-motor-mounts.html "Railcore II ZL series motor mounts")
+* [![Railcore II ZL series motor mounts](../pictures/151/railcore-ii-zl-series-motor-mounts.jpg "Railcore II ZL series motor mounts")](railcore/28-railcore-ii-zl-series-motor-mounts/index.html "Railcore II ZL series motor mounts")
 
   $20.00
 
   Out of stock
 
-  ##### [Railcore II ZL series motor mounts](https://713maker.com/gb/railcore/28-railcore-ii-zl-series-motor-mounts.html "Railcore II ZL series motor mounts")
+  ##### [Railcore II ZL series motor mounts](railcore/28-railcore-ii-zl-series-motor-mounts/index.html "Railcore II ZL series motor mounts")
 
   CNC milled RailCore II ZL series motor mounts.
 
