@@ -4,9 +4,6 @@
 # 7075 High temperature Z axis yoke magnetic compensator - 713maker.com
 
 ![7075 High temperature Z axis yoke magnetic compensator - Standard configuraiton](../../../pictures/1153/7075-high-temperature-z-axis-yoke-magnetic-compensator.jpg "7075 High temperature Z axis yoke magnetic compensator - Standard configuraiton")
-View larger
-
-[Previous](javascript:{} "Other views")
 
 * [![7075 High temperature Z axis yoke magnetic compensator - Standard configuraiton](../../../pictures/1153/7075-high-temperature-z-axis-yoke-magnetic-compensator.jpg "7075 High temperature Z axis yoke magnetic compensator - Standard configuraiton")](../../../pictures/1153/7075-high-temperature-z-axis-yoke-magnetic-compensator.jpg "7075 High temperature Z axis yoke magnetic compensator - Standard configuraiton")
 * [![7075 High temperature Z axis yoke magnetic compensator - Each set includes 3 axes](../../../pictures/1154/7075-high-temperature-z-axis-yoke-magnetic-compensator.jpg "7075 High temperature Z axis yoke magnetic compensator - Each set includes 3 axes")](../../../pictures/1154/7075-high-temperature-z-axis-yoke-magnetic-compensator.jpg "7075 High temperature Z axis yoke magnetic compensator - Each set includes 3 axes")
@@ -19,10 +16,6 @@ View larger
 * [![How the magnets, rods, and ball bearings fit together](../../../pictures/1161/7075-high-temperature-z-axis-yoke-magnetic-compensator.jpg "How the magnets, rods, and ball bearings fit together")](../../../pictures/1161/7075-high-temperature-z-axis-yoke-magnetic-compensator.jpg "How the magnets, rods, and ball bearings fit together")
 * [![Compatible with Zyltech (left) and LDO (right) anti-backlash lead screw nuts](../../../pictures/1168/7075-high-temperature-z-axis-yoke-magnetic-compensator.jpg "Compatible with Zyltech (left) and LDO (right) anti-backlash lead screw nuts")](../../../pictures/1168/7075-high-temperature-z-axis-yoke-magnetic-compensator.jpg "Compatible with Zyltech (left) and LDO (right) anti-backlash lead screw nuts")
 * [![Original (black) screw vs zinc low profile M4 screw (optional) shown on Z axis yoke](../../../pictures/1169/7075-high-temperature-z-axis-yoke-magnetic-compensator.jpg "Original (black) screw vs zinc low profile M4 screw (optional) shown on Z axis yoke")](../../../pictures/1169/7075-high-temperature-z-axis-yoke-magnetic-compensator.jpg "Original (black) screw vs zinc low profile M4 screw (optional) shown on Z axis yoke")
-
-[Next](javascript:{} "Other views")
-
-[Display all pictures](index.html)
 
 # 7075 High temperature Z axis yoke magnetic compensator
 
@@ -38,15 +31,11 @@ Made from high strength 7075 T6 aluminum.
 
 This item is low on stock
 
-Availability date:
-
 Subscribe To When In Stock
 
 You have successfully subscribed to this product
 
 [contact-form-7 id="2"]
-
-* [Print](javascript:print();)
 
 $125.00
 

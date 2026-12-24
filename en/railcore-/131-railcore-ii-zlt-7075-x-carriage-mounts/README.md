@@ -4,19 +4,12 @@
 # Railcore II ZL/T - 7075 X carriage mounts - 713maker.com
 
 ![Railcore II ZL/T - 7075 X carriage mount kit (78g)](../../../pictures/999/railcore-ii-zlt-7075-x-carriage-mounts.jpg "Railcore II ZL/T - 7075 X carriage mount kit (78g)")
-View larger
-
-[Previous](javascript:{} "Other views")
 
 * [![Railcore II ZL/T - 7075 X carriage mount kit (78g)](../../../pictures/999/railcore-ii-zlt-7075-x-carriage-mounts.jpg "Railcore II ZL/T - 7075 X carriage mount kit (78g)")](../../../pictures/999/railcore-ii-zlt-7075-x-carriage-mounts.jpg "Railcore II ZL/T - 7075 X carriage mount kit (78g)")
 * [![Railcore II ZL/T - 7075 X carriage mount kit (78g)](../../../pictures/1000/railcore-ii-zlt-7075-x-carriage-mounts.jpg "Railcore II ZL/T - 7075 X carriage mount kit (78g)")](../../../pictures/1000/railcore-ii-zlt-7075-x-carriage-mounts.jpg "Railcore II ZL/T - 7075 X carriage mount kit (78g)")
 * [![Railcore II ZL/T - 7075 X carriage mount kit (78g)](../../../pictures/998/railcore-ii-zlt-7075-x-carriage-mounts.jpg "Railcore II ZL/T - 7075 X carriage mount kit (78g)")](../../../pictures/998/railcore-ii-zlt-7075-x-carriage-mounts.jpg "Railcore II ZL/T - 7075 X carriage mount kit (78g)")
 * [![Railcore II ZL/T - 7075 X carriage mount kit (78g)](../../../pictures/1001/railcore-ii-zlt-7075-x-carriage-mounts.jpg "Railcore II ZL/T - 7075 X carriage mount kit (78g)")](../../../pictures/1001/railcore-ii-zlt-7075-x-carriage-mounts.jpg "Railcore II ZL/T - 7075 X carriage mount kit (78g)")
 * [![6061 vs 7075 Aluminum](../../../pictures/975/railcore-ii-zlt-7075-x-carriage-mounts.jpg "6061 vs 7075 Aluminum")](../../../pictures/975/railcore-ii-zlt-7075-x-carriage-mounts.jpg "6061 vs 7075 Aluminum")
-
-[Next](javascript:{} "Other views")
-
-[Display all pictures](index.html)
 
 # Railcore II ZL/T - 7075 X carriage mounts
 
@@ -30,15 +23,11 @@ Made from high strength 7075 T6 aluminum.
 
 This item is low on stock
 
-Availability date:
-
 Subscribe To When In Stock
 
 You have successfully subscribed to this product
 
 [contact-form-7 id="2"]
-
-* [Print](javascript:print();)
 
 $45.00
 
@@ -59,7 +48,7 @@ These parts are made out of high strength 7075 T6 aluminum and are designed for
 
 We know that every gram counts on the moving parts of a core XY printer and we found that we could make our parts even lighter and stronger by switching from 6061 to 7075 aluminum.  With that mind, we have taken this extra step with our 7075 series of parts, to further enhance the performance of your printer.
 
-These full metal X carriages mount the Y axis to the X axis linear guides.  These parts are based on the RailCore open source files **[here](../../../other-hosts/github.com/railcore/parts/blob/master/STEP/Milled_Back_X_Carriage.iges/index.html)** and **[here](../../../other-hosts/github.com/railcore/parts/blob/master/STEP/Milled_Front_X_Carriage.iges/index.html)** yet have been milled out of 7075 aluminum and slightly modified for weight reduction and strength enhancement.
+These full metal X carriages mount the Y axis to the X axis linear guides.  These parts are based on the RailCore open source files **[here](https://github.com/railcore/parts/blob/master/STEP/Milled_Back_X_Carriage.iges)** and **[here](https://github.com/railcore/parts/blob/master/STEP/Milled_Front_X_Carriage.iges)** yet have been milled out of 7075 aluminum and slightly modified for weight reduction and strength enhancement.
 
 By utilizing the advantages of high strength 7075 aluminum, we have been able to reduce the weight of the parts while maintaining the same strength as the original parts even with a number of weight reducing pockets and recesses.  Both X carriage mounts together weigh in at only 78 grams and have beautiful shiny faces and sides with chamfered edges.  For comparison, the original X carriage mounts when made out of 6061 are 99 grams.
 

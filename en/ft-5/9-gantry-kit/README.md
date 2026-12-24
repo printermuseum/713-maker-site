@@ -4,9 +4,6 @@
 # FT-5 Gantry mount kit - 713maker.com
 
 ![Gantry Kit](../../../pictures/25/gantry-kit.jpg "Gantry Kit")
-View larger
-
-[Previous](javascript:{} "Other views")
 
 * [![Gantry Kit](../../../pictures/25/gantry-kit.jpg "Gantry Kit")](../../../pictures/25/gantry-kit.jpg "Gantry Kit")
 * [![Gantry Kit](../../../pictures/129/gantry-kit.jpg "Gantry Kit")](../../../pictures/129/gantry-kit.jpg "Gantry Kit")
@@ -19,10 +16,6 @@ View larger
 * [![Gantry Kit](../../../pictures/136/gantry-kit.jpg "Gantry Kit")](../../../pictures/136/gantry-kit.jpg "Gantry Kit")
 * [![Gantry Kit](../../../pictures/137/gantry-kit.jpg "Gantry Kit")](../../../pictures/137/gantry-kit.jpg "Gantry Kit")
 
-[Next](javascript:{} "Other views")
-
-[Display all pictures](index.html)
-
 # FT-5 Gantry mount kit
 
 Reference:
@@ -33,15 +26,11 @@ Sorry, this item is currently out of stock
 
 This item is low on stock
 
-Availability date:
-
 Subscribe To When In Stock
 
 You have successfully subscribed to this product
 
 [contact-form-7 id="2"]
-
-* [Print](javascript:print();)
 
 $60.00
 

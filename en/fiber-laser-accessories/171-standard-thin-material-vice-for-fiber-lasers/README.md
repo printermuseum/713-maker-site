@@ -6,9 +6,6 @@
 Sale!
 
 ![Standard Thin Material Vice for Fiber Lasers](../../../pictures/1222/standard-thin-material-vice-for-fiber-lasers.jpg "Standard Thin Material Vice for Fiber Lasers")
-View larger
-
-[Previous](javascript:{} "Other views")
 
 * [![Standard Thin Material Vice for Fiber Lasers](../../../pictures/1222/standard-thin-material-vice-for-fiber-lasers.jpg "Standard Thin Material Vice for Fiber Lasers")](../../../pictures/1222/standard-thin-material-vice-for-fiber-lasers.jpg "Standard Thin Material Vice for Fiber Lasers")
 * [![Maximum jaw opening ~190 mm (7.5 in)](../../../pictures/1249/standard-thin-material-vice-for-fiber-lasers.jpg "Maximum jaw opening ~190 mm (7.5 in)")](../../../pictures/1249/standard-thin-material-vice-for-fiber-lasers.jpg "Maximum jaw opening ~190 mm (7.5 in)")
@@ -28,10 +25,6 @@ View larger
 * [![Coin-holding screws project only 1.8 mm high, allowing for edge-to-edge coin engraving](../../../pictures/1242/standard-thin-material-vice-for-fiber-lasers.jpg "Coin-holding screws project only 1.8 mm high, allowing for edge-to-edge coin engraving")](../../../pictures/1242/standard-thin-material-vice-for-fiber-lasers.jpg "Coin-holding screws project only 1.8 mm high, allowing for edge-to-edge coin engraving")
 * [![Holds up to two 40 mm coins simultaneously](../../../pictures/1240/standard-thin-material-vice-for-fiber-lasers.jpg "Holds up to two 40 mm coins simultaneously")](../../../pictures/1240/standard-thin-material-vice-for-fiber-lasers.jpg "Holds up to two 40 mm coins simultaneously")
 
-[Next](javascript:{} "Other views")
-
-[Display all pictures](index.html)
-
 # Standard Thin Material Vice for Fiber Lasers
 
 Reference:
@@ -42,15 +35,11 @@ The **Standard Thin Material Vice** offers a simple, reliable clamping solution 
 
 This item is low on stock
 
-Availability date:
-
 Subscribe To When In Stock
 
 You have successfully subscribed to this product
 
 [contact-form-7 id="2"]
-
-* [Print](javascript:print();)
 
 $125.00
 

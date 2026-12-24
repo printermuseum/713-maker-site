@@ -3,20 +3,13 @@
 
 # M4 individual screws - 713maker.com
 
-![M4 individual screws](https://713maker.com/1076-large_default/m4-individual-screws.jpg "M4 individual screws")
-View larger
+![M4 individual screws](../../../pictures/1076/m4-individual-screws.jpg "M4 individual screws")
 
-[Previous](javascript:{} "Other views")
-
-* [![M4 individual screws](https://713maker.com/1076-cart_default/m4-individual-screws.jpg "M4 individual screws")](https://713maker.com/1076-thickbox_default/m4-individual-screws.jpg "M4 individual screws")
-* [![M4 individual screws](https://713maker.com/1078-cart_default/m4-individual-screws.jpg "M4 individual screws")](https://713maker.com/1078-thickbox_default/m4-individual-screws.jpg "M4 individual screws")
-* [![M4 individual screws](https://713maker.com/1077-cart_default/m4-individual-screws.jpg "M4 individual screws")](https://713maker.com/1077-thickbox_default/m4-individual-screws.jpg "M4 individual screws")
-* [![M4 individual screws](https://713maker.com/1064-cart_default/m4-individual-screws.jpg "M4 individual screws")](https://713maker.com/1064-thickbox_default/m4-individual-screws.jpg "M4 individual screws")
-* [![M4 individual screws](https://713maker.com/1063-cart_default/m4-individual-screws.jpg "M4 individual screws")](https://713maker.com/1063-thickbox_default/m4-individual-screws.jpg "M4 individual screws")
-
-[Next](javascript:{} "Other views")
-
-[Display all pictures](index.html)
+* [![M4 individual screws](../../../pictures/1076/m4-individual-screws.jpg "M4 individual screws")](../../../pictures/1076/m4-individual-screws.jpg "M4 individual screws")
+* [![M4 individual screws](../../../pictures/1078/m4-individual-screws.jpg "M4 individual screws")](../../../pictures/1078/m4-individual-screws.jpg "M4 individual screws")
+* [![M4 individual screws](../../../pictures/1077/m4-individual-screws.jpg "M4 individual screws")](../../../pictures/1077/m4-individual-screws.jpg "M4 individual screws")
+* [![M4 individual screws](../../../pictures/1064/m4-individual-screws.jpg "M4 individual screws")](../../../pictures/1064/m4-individual-screws.jpg "M4 individual screws")
+* [![M4 individual screws](../../../pictures/1063/m4-individual-screws.jpg "M4 individual screws")](../../../pictures/1063/m4-individual-screws.jpg "M4 individual screws")
 
 # M4 individual screws
 
@@ -26,15 +19,11 @@ This product is no longer in stock
 
 Warning: Last items in stock!
 
-Availability date:
-
 Subscribe To When In Stock
 
 You have successfully subscribed to this product
 
 [contact-form-7 id="2"]
-
-* [Print](javascript:print();)
 
 $0.25
 

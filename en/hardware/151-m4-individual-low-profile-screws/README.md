@@ -4,19 +4,12 @@
 # M4 individual low profile screws - 713maker.com
 
 ![M4 individual screws](../../../pictures/1076/m4-individual-low-profile-screws.jpg "M4 individual screws")
-View larger
-
-[Previous](javascript:{} "Other views")
 
 * [![M4 individual screws](../../../pictures/1076/m4-individual-low-profile-screws.jpg "M4 individual screws")](../../../pictures/1076/m4-individual-low-profile-screws.jpg "M4 individual screws")
 * [![M4 individual screws](../../../pictures/1078/m4-individual-low-profile-screws.jpg "M4 individual screws")](../../../pictures/1078/m4-individual-low-profile-screws.jpg "M4 individual screws")
 * [![M4 individual screws](../../../pictures/1077/m4-individual-low-profile-screws.jpg "M4 individual screws")](../../../pictures/1077/m4-individual-low-profile-screws.jpg "M4 individual screws")
 * [![Original (black) screw vs zinc low profile M4 screw shown on Z axis yoke](../../../pictures/1064/m4-individual-low-profile-screws.jpg "Original (black) screw vs zinc low profile M4 screw shown on Z axis yoke")](../../../pictures/1064/m4-individual-low-profile-screws.jpg "Original (black) screw vs zinc low profile M4 screw shown on Z axis yoke")
 * [![Original (black) screw vs zinc low profile M4 screw shown on Z axis yoke](../../../pictures/1063/m4-individual-low-profile-screws.jpg "Original (black) screw vs zinc low profile M4 screw shown on Z axis yoke")](../../../pictures/1063/m4-individual-low-profile-screws.jpg "Original (black) screw vs zinc low profile M4 screw shown on Z axis yoke")
-
-[Next](javascript:{} "Other views")
-
-[Display all pictures](index.html)
 
 # M4 individual low profile screws
 
@@ -30,15 +23,11 @@ Sorry, this item is currently out of stock
 
 This item is low on stock
 
-Availability date:
-
 Subscribe To When In Stock
 
 You have successfully subscribed to this product
 
 [contact-form-7 id="2"]
-
-* [Print](javascript:print();)
 
 $0.25
 

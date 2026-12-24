@@ -4,9 +4,6 @@
 # Railcore II ZLT Z axis bearing kit - 713maker.com
 
 ![Railcore II ZLT Z axis bearing kit](../../../pictures/855/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit")
-View larger
-
-[Previous](javascript:{} "Other views")
 
 * [![Railcore II ZLT Z axis bearing kit](../../../pictures/855/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit")](../../../pictures/855/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit")
 * [![Railcore II ZLT Z axis bearing kit](../../../pictures/845/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit")](../../../pictures/845/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit")
@@ -20,25 +17,17 @@ View larger
 * [![Railcore II ZLT Z axis bearing kit](../../../pictures/844/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit")](../../../pictures/844/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit")
 * [![Railcore II ZLT Z axis bearing kit](../../../pictures/851/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit")](../../../pictures/851/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit")
 
-[Next](javascript:{} "Other views")
-
-[Display all pictures](index.html)
-
 # Railcore II ZLT Z axis bearing kit
 
 Reference:
 
 Warning: Last items in stock!
 
-Availability date:
-
 Subscribe To When In Stock
 
 You have successfully subscribed to this product
 
 [contact-form-7 id="2"]
-
-* [Print](javascript:print();)
 
 $45.00
 

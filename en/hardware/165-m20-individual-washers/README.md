@@ -4,7 +4,6 @@
 # M2.0 individual washers - 713maker.com
 
 ![M2.0 - 5mm OD 2.2mm ID](../../../pictures/1194/m20-individual-washers.jpg "M2.0 - 5mm OD 2.2mm ID")
-View larger
 
 * [![M2.0 - 5mm OD 2.2mm ID](../../../pictures/1194/m20-individual-washers.jpg "M2.0 - 5mm OD 2.2mm ID")](../../../pictures/1194/m20-individual-washers.jpg "M2.0 - 5mm OD 2.2mm ID")
 
@@ -18,15 +17,11 @@ Sorry, this item is currently out of stock
 
 This item is low on stock
 
-Availability date:
-
 Subscribe To When In Stock
 
 You have successfully subscribed to this product
 
 [contact-form-7 id="2"]
-
-* [Print](javascript:print();)
 
 $0.12
 

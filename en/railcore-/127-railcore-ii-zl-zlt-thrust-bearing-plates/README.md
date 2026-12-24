@@ -4,9 +4,6 @@
 # Railcore II ZL / ZLT thrust bearing plate kit - 713maker.com
 
 ![Includes 3 bearings and 12 M3 16mm screws](../../../pictures/830/railcore-ii-zl-zlt-thrust-bearing-plates.jpg "Includes 3 bearings and 12 M3 16mm screws")
-View larger
-
-[Previous](javascript:{} "Other views")
 
 * [![Includes 3 bearings and 12 M3 16mm screws](../../../pictures/830/railcore-ii-zl-zlt-thrust-bearing-plates.jpg "Includes 3 bearings and 12 M3 16mm screws")](../../../pictures/830/railcore-ii-zl-zlt-thrust-bearing-plates.jpg "Includes 3 bearings and 12 M3 16mm screws")
 * [![Features full metal thrust bearing for high temp printing](../../../pictures/829/railcore-ii-zl-zlt-thrust-bearing-plates.jpg "Features full metal thrust bearing for high temp printing")](../../../pictures/829/railcore-ii-zl-zlt-thrust-bearing-plates.jpg "Features full metal thrust bearing for high temp printing")
@@ -18,10 +15,6 @@ View larger
 * [![The included M3 16mm screws firmly attach the stepper and bearing mounting plate](../../../pictures/837/railcore-ii-zl-zlt-thrust-bearing-plates.jpg "The included M3 16mm screws firmly attach the stepper and bearing mounting plate")](../../../pictures/837/railcore-ii-zl-zlt-thrust-bearing-plates.jpg "The included M3 16mm screws firmly attach the stepper and bearing mounting plate")
 * [![6061 T6 vs 7075 T6](../../../pictures/839/railcore-ii-zl-zlt-thrust-bearing-plates.jpg "6061 T6 vs 7075 T6")](../../../pictures/839/railcore-ii-zl-zlt-thrust-bearing-plates.jpg "6061 T6 vs 7075 T6")
 
-[Next](javascript:{} "Other views")
-
-[Display all pictures](index.html)
-
 # Railcore II ZL / ZLT thrust bearing plate kit
 
 Reference:
@@ -32,15 +25,11 @@ Made from high strength 7075 T6 aluminum.
 
 This item is low on stock
 
-Availability date:
-
 Subscribe To When In Stock
 
 You have successfully subscribed to this product
 
 [contact-form-7 id="2"]
-
-* [Print](javascript:print();)
 
 $20.00
 

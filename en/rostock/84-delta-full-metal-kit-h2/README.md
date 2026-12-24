@@ -4,9 +4,6 @@
 # H2 Delta - full metal kit - 713maker.com
 
 ![Full metal H2 kit with pocketed faces](../../../pictures/533/delta-full-metal-kit-h2.jpg "Full metal H2 kit with pocketed faces")
-View larger
-
-[Previous](javascript:{} "Other views")
 
 * [![Full metal H2 kit with pocketed faces](../../../pictures/533/delta-full-metal-kit-h2.jpg "Full metal H2 kit with pocketed faces")](../../../pictures/533/delta-full-metal-kit-h2.jpg "Full metal H2 kit with pocketed faces")
 * [![Full metal H2 kit with pocketed faces](../../../pictures/534/delta-full-metal-kit-h2.jpg "Full metal H2 kit with pocketed faces")](../../../pictures/534/delta-full-metal-kit-h2.jpg "Full metal H2 kit with pocketed faces")
@@ -16,10 +13,6 @@ View larger
 * [![Full metal H2 kit with pocketed faces](../../../pictures/538/delta-full-metal-kit-h2.jpg "Full metal H2 kit with pocketed faces")](../../../pictures/538/delta-full-metal-kit-h2.jpg "Full metal H2 kit with pocketed faces")
 * [![Full metal H2 kit with pocketed faces](../../../pictures/539/delta-full-metal-kit-h2.jpg "Full metal H2 kit with pocketed faces")](../../../pictures/539/delta-full-metal-kit-h2.jpg "Full metal H2 kit with pocketed faces")
 * [![Full metal H2 kit with pocketed faces](../../../pictures/540/delta-full-metal-kit-h2.jpg "Full metal H2 kit with pocketed faces")](../../../pictures/540/delta-full-metal-kit-h2.jpg "Full metal H2 kit with pocketed faces")
-
-[Next](javascript:{} "Other views")
-
-[Display all pictures](index.html)
 
 # H2 Delta - full metal kit
 
@@ -35,15 +28,11 @@ Sorry, this item is currently out of stock
 
 This item is low on stock
 
-Availability date:
-
 Subscribe To When In Stock
 
 You have successfully subscribed to this product
 
 [contact-form-7 id="2"]
-
-* [Print](javascript:print();)
 
 $150.00
 

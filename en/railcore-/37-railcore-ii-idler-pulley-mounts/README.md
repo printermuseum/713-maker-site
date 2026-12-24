@@ -4,19 +4,12 @@
 # RailCore II idler pulley mount set. - 713maker.com
 
 ![RailCore II idler pulley mounts](../../../pictures/37/railcore-ii-idler-pulley-mounts.jpg "RailCore II idler pulley mounts")
-View larger
-
-[Previous](javascript:{} "Other views")
 
 * [![RailCore II idler pulley mounts](../../../pictures/37/railcore-ii-idler-pulley-mounts.jpg "RailCore II idler pulley mounts")](../../../pictures/37/railcore-ii-idler-pulley-mounts.jpg "RailCore II idler pulley mounts")
 * [![RailCore II idler pulley mounts](../../../pictures/66/railcore-ii-idler-pulley-mounts.jpg "RailCore II idler pulley mounts")](../../../pictures/66/railcore-ii-idler-pulley-mounts.jpg "RailCore II idler pulley mounts")
 * [![RailCore II idler pulley mounts](../../../pictures/67/railcore-ii-idler-pulley-mounts.jpg "RailCore II idler pulley mounts")](../../../pictures/67/railcore-ii-idler-pulley-mounts.jpg "RailCore II idler pulley mounts")
 * [![RailCore II idler pulley mounts](../../../pictures/68/railcore-ii-idler-pulley-mounts.jpg "RailCore II idler pulley mounts")](../../../pictures/68/railcore-ii-idler-pulley-mounts.jpg "RailCore II idler pulley mounts")
 * [![RailCore II idler pulley mounts](../../../pictures/155/railcore-ii-idler-pulley-mounts.jpg "RailCore II idler pulley mounts")](../../../pictures/155/railcore-ii-idler-pulley-mounts.jpg "RailCore II idler pulley mounts")
-
-[Next](javascript:{} "Other views")
-
-[Display all pictures](index.html)
 
 # RailCore II idler pulley mount set.
 
@@ -32,15 +25,11 @@ Sorry, this item is currently out of stock
 
 This item is low on stock
 
-Availability date:
-
 Subscribe To When In Stock
 
 You have successfully subscribed to this product
 
 [contact-form-7 id="2"]
-
-* [Print](javascript:print();)
 
 $20.00
 

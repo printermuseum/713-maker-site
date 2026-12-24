@@ -4,9 +4,6 @@
 # Railcore II ZLT Z axis bearing kit - 713maker.com
 
 ![Railcore II ZLT Z axis bearing kit - flipped yoke config](../../../pictures/855/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit - flipped yoke config")
-View larger
-
-[Previous](javascript:{} "Other views")
 
 * [![Railcore II ZLT Z axis bearing kit - flipped yoke config](../../../pictures/855/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit - flipped yoke config")](../../../pictures/855/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit - flipped yoke config")
 * [![Railcore II ZLT Z axis bearing kit - standard config](../../../pictures/845/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit - standard config")](../../../pictures/845/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit - standard config")
@@ -20,10 +17,6 @@ View larger
 * [![Features space for up to a 30mm (height) x 25mm (diameter) motor coupler](../../../pictures/844/railcore-ii-zlt-z-axis-bearing-kit.jpg "Features space for up to a 30mm (height) x 25mm (diameter) motor coupler")](../../../pictures/844/railcore-ii-zlt-z-axis-bearing-kit.jpg "Features space for up to a 30mm (height) x 25mm (diameter) motor coupler")
 * [![Railcore II ZLT Z axis bearing kit - standard vs. flipped yoke config](../../../pictures/851/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit - standard vs. flipped yoke config")](../../../pictures/851/railcore-ii-zlt-z-axis-bearing-kit.jpg "Railcore II ZLT Z axis bearing kit - standard vs. flipped yoke config")
 
-[Next](javascript:{} "Other views")
-
-[Display all pictures](index.html)
-
 # Railcore II ZLT Z axis bearing kit
 
 Reference:
@@ -36,15 +29,11 @@ Made from high strength 7075 T6 aluminum.
 
 This item is low on stock
 
-Availability date:
-
 Subscribe To When In Stock
 
 You have successfully subscribed to this product
 
 [contact-form-7 id="2"]
-
-* [Print](javascript:print();)
 
 $45.00
 

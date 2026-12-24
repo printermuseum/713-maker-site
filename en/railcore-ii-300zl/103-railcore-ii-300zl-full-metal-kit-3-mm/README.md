@@ -4,9 +4,6 @@
 # Railcore II 300ZL full metal kit (3 mm) - 713maker.com
 
 ![Railcore II 300ZL full metal kit (3 mm) 6 mm vs 3 mm panels shown with optional powder coating.](../../../pictures/665/railcore-ii-300zl-full-metal-kit-3-mm.jpg "Railcore II 300ZL full metal kit (3 mm) 6 mm vs 3 mm panels shown with optional powder coating.")
-View larger
-
-[Previous](javascript:{} "Other views")
 
 * [![Railcore II 300ZL full metal kit (3 mm) 6 mm vs 3 mm panels shown with optional powder coating.](../../../pictures/665/railcore-ii-300zl-full-metal-kit-3-mm.jpg "Railcore II 300ZL full metal kit (3 mm) 6 mm vs 3 mm panels shown with optional powder coating.")](../../../pictures/665/railcore-ii-300zl-full-metal-kit-3-mm.jpg "Railcore II 300ZL full metal kit (3 mm) 6 mm vs 3 mm panels shown with optional powder coating.")
 * [![Railcore II 300ZL custom Duet side panel shown with optional powder coating.](../../../pictures/663/railcore-ii-300zl-full-metal-kit-3-mm.jpg "Railcore II 300ZL custom Duet side panel shown with optional powder coating.")](../../../pictures/663/railcore-ii-300zl-full-metal-kit-3-mm.jpg "Railcore II 300ZL custom Duet side panel shown with optional powder coating.")
@@ -17,10 +14,6 @@ View larger
 * [![Railcore II 300ZL full metal kit (3 mm) Raw finish sample ](../../../pictures/667/railcore-ii-300zl-full-metal-kit-3-mm.jpg "Railcore II 300ZL full metal kit (3 mm) Raw finish sample ")](../../../pictures/667/railcore-ii-300zl-full-metal-kit-3-mm.jpg "Railcore II 300ZL full metal kit (3 mm) Raw finish sample ")
 * [![Railcore II 300ZL full metal kit (3 mm) Standard duet side panels in striped finish](../../../pictures/668/railcore-ii-300zl-full-metal-kit-3-mm.jpg "Railcore II 300ZL full metal kit (3 mm) Standard duet side panels in striped finish")](../../../pictures/668/railcore-ii-300zl-full-metal-kit-3-mm.jpg "Railcore II 300ZL full metal kit (3 mm) Standard duet side panels in striped finish")
 * [![Railcore II 300ZL full metal kit (3 mm) Raw finish sample (note fixture marks at slots)](../../../pictures/669/railcore-ii-300zl-full-metal-kit-3-mm.jpg "Railcore II 300ZL full metal kit (3 mm) Raw finish sample (note fixture marks at slots)")](../../../pictures/669/railcore-ii-300zl-full-metal-kit-3-mm.jpg "Railcore II 300ZL full metal kit (3 mm) Raw finish sample (note fixture marks at slots)")
-
-[Next](javascript:{} "Other views")
-
-[Display all pictures](index.html)
 
 # Railcore II 300ZL full metal kit (3 mm)
 
@@ -34,15 +27,11 @@ This product is thinner, has a different finish, and a few other minor differenc
 
 This item is low on stock
 
-Availability date:
-
 Subscribe To When In Stock
 
 You have successfully subscribed to this product
 
 [contact-form-7 id="2"]
-
-* [Print](javascript:print();)
 
 $275.00
 

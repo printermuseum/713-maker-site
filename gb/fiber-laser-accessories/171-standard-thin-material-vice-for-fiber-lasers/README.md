@@ -6,9 +6,6 @@
 Sale!
 
 ![Standard Thin Material Vice for Fiber Lasers](../../../pictures/1222/standard-thin-material-vice-for-fiber-lasers.jpg "Standard Thin Material Vice for Fiber Lasers")
-View larger
-
-[Previous](javascript:{} "Other views")
 
 * [![Standard Thin Material Vice for Fiber Lasers](../../../pictures/1222/standard-thin-material-vice-for-fiber-lasers.jpg "Standard Thin Material Vice for Fiber Lasers")](../../../pictures/1222/standard-thin-material-vice-for-fiber-lasers.jpg "Standard Thin Material Vice for Fiber Lasers")
 * [![Standard Thin Material Vice for Fiber Lasers](../../../pictures/1249/standard-thin-material-vice-for-fiber-lasers.jpg "Standard Thin Material Vice for Fiber Lasers")](../../../pictures/1249/standard-thin-material-vice-for-fiber-lasers.jpg "Standard Thin Material Vice for Fiber Lasers")
@@ -28,25 +25,17 @@ View larger
 * [![Standard Thin Material Vice for Fiber Lasers](../../../pictures/1242/standard-thin-material-vice-for-fiber-lasers.jpg "Standard Thin Material Vice for Fiber Lasers")](../../../pictures/1242/standard-thin-material-vice-for-fiber-lasers.jpg "Standard Thin Material Vice for Fiber Lasers")
 * [![Standard Thin Material Vice for Fiber Lasers](../../../pictures/1240/standard-thin-material-vice-for-fiber-lasers.jpg "Standard Thin Material Vice for Fiber Lasers")](../../../pictures/1240/standard-thin-material-vice-for-fiber-lasers.jpg "Standard Thin Material Vice for Fiber Lasers")
 
-[Next](javascript:{} "Other views")
-
-[Display all pictures](index.html)
-
 # Standard Thin Material Vice for Fiber Lasers
 
 Reference:
 
 Warning: Last items in stock!
 
-Availability date:
-
 Subscribe To When In Stock
 
 You have successfully subscribed to this product
 
 [contact-form-7 id="2"]
-
-* [Print](javascript:print();)
 
 $125.00
 
