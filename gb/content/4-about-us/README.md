@@ -3,7 +3,7 @@
 
 # About us - 713maker.com
 
-# About us
+# ![](http://713maker.com/PS/img/cms/2016-07-15%2022-40-46.jpg)About us
 
 ### We are a micro-manufacturer
 
