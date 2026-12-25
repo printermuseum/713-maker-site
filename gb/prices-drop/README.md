@@ -13,7 +13,7 @@
 
   In Stock
 
-  [Sale!](../fiber-laser-accessories/171-standard-thin-material-vice-for-fiber-lasers/index.html)
+  [Sale!](../fiber-laser-accessories/171-standard-thin-material-vice-for-fiber-lasers/README.md)
 
   ##### [Standard Thin Material Vice for Fiber Lasers](../fiber-laser-accessories/171-standard-thin-material-vice-for-fiber-lasers/index.html "Standard Thin Material Vice for Fiber Lasers")
 

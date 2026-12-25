@@ -3,10 +3,10 @@
 
 # - 713maker.com
 
-# [Home](../../../../index.html)
+# [Home](../../../../HOME.md)
 
 List of pages in Home:
 
-* [Shipping / Returns](../../1-shipping-returns/index.html)
-* [About us](../../4-about-us/index.html)
-* [Services](../../5-Our-services/index.html)
+* [Shipping / Returns](../../1-shipping-returns/README.md)
+* [About us](../../4-about-us/README.md)
+* [Services](../../5-Our-services/README.md)

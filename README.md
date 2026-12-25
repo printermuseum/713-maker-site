@@ -13,7 +13,7 @@ so that manuals, drawings and product information stay available if they ever go
 ## Find something
 
 [**All pages**](PAGES.md). Folders follow the shop's own addresses. Every page is kept twice: `README.md` to read here, and
-`index.html`. 278 pages and 732 pictures, drawings and downloads so far.
+`index.html`. 278 pages and 734 pictures, drawings and downloads so far.
 
 - `gone-from-the-shop/`: pages and files that we found only in the Internet Archive's Wayback Machine.
 - [Web archive file (WARC)](https://github.com/printermuseum/713-maker-site/releases/tag/warc): the whole copy as one file, for ReplayWeb.page and similar readers.

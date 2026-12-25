@@ -26,14 +26,14 @@
 * [Custom Work](../../../33-custom-work/index.html "We offer per job pricing with no set up fees and no minimum order size. Your job, one price. You’ll know the exact cost before we even get started on your job.  We specialize in one-time or small-batch jobs. 
    Let us help bring your ideas to life.")
 
-[Information](../../../content/category/1-home/index.html)
+[Information](../../../content/category/1-home/README.md)
 
 * [Shipping / Returns](../../../content/1-shipping-returns/index.html "Shipping / Returns")
 * [About us](../../../content/4-about-us/index.html "About us")
 
 [Specials](../../../prices-drop/index.html "Specials")
 
-* [![Standard Thin Material Vice for Fiber Lasers](../../../../pictures/1222/standard-thin-material-vice-for-fiber-lasers.jpg "Standard Thin Material Vice for Fiber Lasers")](../../../fiber-laser-accessories/171-standard-thin-material-vice-for-fiber-lasers/index.html)
+* [![Standard Thin Material Vice for Fiber Lasers](../../../../pictures/1222/standard-thin-material-vice-for-fiber-lasers.jpg "Standard Thin Material Vice for Fiber Lasers")](../../../fiber-laser-accessories/171-standard-thin-material-vice-for-fiber-lasers/README.md)
 
   ##### [Standard Thin Material Vice for Fiber Lasers](../../../fiber-laser-accessories/171-standard-thin-material-vice-for-fiber-lasers/index.html "Standard Thin Material Vice for Fiber Lasers")
 

@@ -13,17 +13,17 @@ Subcategories
 
 * [![RailCore II 300ZL](https://713maker.com/c/16-medium_default/railcore-ii-300zl.jpg)](../16-railcore-ii-300zl/index.html "RailCore II 300ZL")
 
-  ##### [RailCore II 300ZL](../16-railcore-ii-300zl/index.html)
+  ##### [RailCore II 300ZL](../16-railcore-ii-300zl/README.md)
 
   CNC milled parts for the RailCore 300ZL.
 * [![RailCore II 300ZLT](../../c/en-default-medium_default/railcore-ii-300zlt.jpg)](../25-railcore-ii-300zlt/index.html "RailCore II 300ZLT")
 
-  ##### [RailCore II 300ZLT](../25-railcore-ii-300zlt/index.html)
+  ##### [RailCore II 300ZLT](../25-railcore-ii-300zlt/README.md)
 
   CNC milled parts for the RailCore 300ZLT.
 * [![ RailCore II 250ZL](https://713maker.com/c/17-medium_default/railcore-ii-250zl.jpg)](../17-railcore-ii-250zl/index.html " RailCore II 250ZL")
 
-  ##### [RailCore II 250ZL](../17-railcore-ii-250zl/index.html)
+  ##### [RailCore II 250ZL](../17-railcore-ii-250zl/README.md)
 
   CNC milled parts for the RailCore II 250ZL
 

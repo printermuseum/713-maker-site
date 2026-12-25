@@ -1,5 +1,5 @@
 file	size	sha256	address	copied	from
-HOME.md	8575	abaf8d52cec23133299b5f228aecf94a9370f6b84b282af7282407ae7046425e	-	-	made from the page
+HOME.md	8574	7f0ed90524ab93c4cf890e98595a2427d1ece0be48b1ac7976901ae6ad963d58	-	-	made from the page
 c/en-default-medium_default/railcore-ii-300zlt.jpg	2985	96f4e97264e8a061b60e47addd15265bd96a011558a2ecffb9ea9d30fabd1914	https://713maker.com/c/en-default-medium_default/railcore-ii-300zlt.jpg	2026-12-24T17:27:46Z	the shop
 c/gb-default-medium_default/railcore-ii-300zlt.jpg	2985	96f4e97264e8a061b60e47addd15265bd96a011558a2ecffb9ea9d30fabd1914	https://713maker.com/c/gb-default-medium_default/railcore-ii-300zlt.jpg	2026-12-24T18:01:05Z	the shop
 en/12-rostock/README.md	6668	743b0ab3f543f288583ed2732bfd904b0e5e3fb4299a355b81534d46b4f0de30	-	-	made from the page
@@ -8,13 +8,13 @@ en/12-rostock@p=2/README.md	3718	4970ade0317486963760e1a3564c4f93796d0d7447e4003
 en/12-rostock@p=2/index.html	37595	d48ccb7c73cad7c4023079dc8c26087688a20e242851b3ef6030431282d7dfe1	https://713maker.com/en/12-rostock?p=2	2026-12-24T18:02:41Z	the shop
 en/13-ft-5/README.md	5773	db934ba5e9c5de45421dfbb4104794ed4850f8d662c992be8e508517770dc978	-	-	made from the page
 en/13-ft-5/index.html	44963	46dcfafb87c138db29e1e0a13d7c75dd3494769d6b97eae4bf40c87aff91c823	https://713maker.com/en/13-ft-5	2026-12-24T17:27:18Z	the shop
-en/14-railcore-/README.md	9283	5e7f7c771e64fd7cb11fb2b468eaf6b7d61e4f15d60c074b822e0dcd6c214c64	-	-	made from the page
+en/14-railcore-/README.md	9280	57ae941d923460a25fcc2929b66c9ebede9ec2d0d90290a102aeef7be5486583	-	-	made from the page
 en/14-railcore-/index.html	55467	39022b439ac6afd41a06a816ceb99f5db0372c04a08ad72c01a049dda4b1fed7	https://713maker.com/en/14-railcore-	2026-12-24T17:27:40Z	the shop
-en/14-railcore-@p=2/README.md	9573	f6cb7160c1565cb7b04594537cb55443c07bc7d8ee50349c2708fc0148fad143	-	-	made from the page
+en/14-railcore-@p=2/README.md	9570	c2db0a5100d7badc4c43a5b08e37849170927a08846354c49eac245b4f3a458d	-	-	made from the page
 en/14-railcore-@p=2/index.html	57361	3b17028e21e0695d44fd957413fffdbd294751d9afc87ad0a2b58f1028aca5e0	https://713maker.com/en/14-railcore-?p=2	2026-12-24T18:04:40Z	the shop
-en/14-railcore-@p=3/README.md	9156	511b1d2a7595efd5b0c60f99a5e4841caf33c92128ae5224b8d9c4037002dabe	-	-	made from the page
+en/14-railcore-@p=3/README.md	9153	883af459ec39c95fa3432d4d66ad42b322db47319ddde9dc6ad45f1f4bac1432	-	-	made from the page
 en/14-railcore-@p=3/index.html	57640	043a28243dbf7c670d3ed07104671937455bfc175a837f2c7aa9a5a268bd7684	https://713maker.com/en/14-railcore-?p=3	2026-12-24T18:06:23Z	the shop
-en/14-railcore-@p=4/README.md	4223	515b76646d2166ae06631001e24829fb40519a6179b956c72b1aaa27a2bdf054	-	-	made from the page
+en/14-railcore-@p=4/README.md	4220	74b45f372ae12712231e1afc64907c61c21349c2cff80f51ab33211a664cbd34	-	-	made from the page
 en/14-railcore-@p=4/index.html	37999	29e114378ee7f344c1760aeeece1165f28b3478f9b2e3d9f8d9209cf4d40d6e5	https://713maker.com/en/14-railcore-?p=4	2026-12-24T18:09:22Z	the shop
 en/16-railcore-ii-300zl/README.md	8310	a880ab7f3239db33ca5ca65b27a9f0cf481f901113a543227471203a605df1e0	-	-	made from the page
 en/16-railcore-ii-300zl/index.html	53164	6e777e2df7d928a2262caa2ce19f12314c695666d86cf0d49f105f40bdf9bca0	https://713maker.com/en/16-railcore-ii-300zl	2026-12-24T17:28:02Z	the shop
@@ -38,7 +38,7 @@ en/25-railcore-ii-300zlt@p=3/README.md	6898	b1626a60dc687cb2431d01c43ca67f47a5de
 en/25-railcore-ii-300zlt@p=3/index.html	50051	8b72b1e33c64e6269d1293b90ce9401e4543e8dbb68ed81aff32b6ad1792913b	https://713maker.com/en/25-railcore-ii-300zlt?p=3	2026-12-24T18:11:27Z	the shop
 en/26-jubilee/README.md	1730	11f8e3867cdf126027160c9a572e141d4bfb4d2d85a0425e0a601a65ca8a2225	-	-	made from the page
 en/26-jubilee/index.html	25009	a84d93fb21cf8cbd0de7cd669eb276fac4ed8d0b8031a66dca676d6b01d4265a	https://713maker.com/en/26-jubilee	2026-12-24T17:28:21Z	the shop
-en/27-fiber-laser-accessories/README.md	5311	1a66d8ed7f0288b21f40df947d0db46d6910b38a323476d36cf21452322da091	-	-	made from the page
+en/27-fiber-laser-accessories/README.md	5310	6240902d6b536d95a793814897193e15125e08d2d87459d5290a585445d1b522	-	-	made from the page
 en/27-fiber-laser-accessories/index.html	39137	79a6fcfff9aa6bd5361ab99239a51362c5ee15221ea6c768bd0a16029c6bc282	https://713maker.com/en/27-fiber-laser-accessories	2026-12-24T17:28:40Z	the shop
 en/29-ft-6/README.md	1039	477469a9e7df285158dae68f1e5b7edcc1966d0e5d124cc620b2371850d6389e	-	-	made from the page
 en/29-ft-6/index.html	24506	079090470ceb191f84d5f626013a468f3a9f3e191fb39f07d3f743cbfe1c6f00	https://713maker.com/en/29-ft-6	2026-12-24T17:27:33Z	the shop
@@ -50,7 +50,7 @@ en/32-hardware/README.md	7004	4e0fadb6e174c284a70df6fb5e903dcbe9d2fc48193f6a17d3
 en/32-hardware/index.html	50485	2b69124c2ab8d0ec9607e20b0b7bbecf2cfa148053a524f466b04bef0157294c	https://713maker.com/en/32-hardware	2026-12-24T17:28:49Z	the shop
 en/33-custom-work/README.md	773	93662aba0d8cfa0b1baf347e64fa401236e27d77213f15da2dc9f04f64d656e5	-	-	made from the page
 en/33-custom-work/index.html	22184	feb6bb9ddae49b88da9e8497a23a779079b2f467704d42d7385094fc25c04ce5	https://713maker.com/en/33-custom-work	2026-12-24T17:29:00Z	the shop
-en/README.md	8539	a624e3221b8856a01676954ada24652b326cbb39b61ecfa8c0702d3cdbeccd3b	-	-	made from the page
+en/README.md	8538	035f67eaf611dea14ec9d6aeffb7713e93546fcde5ad56438ccd3bafc72b4e7a	-	-	made from the page
 en/best-sales/README.md	7443	cc93816893715f1a4b1cb8e2730f9168edf80395521b6c8caa377acb17af98b5	-	-	made from the page
 en/best-sales/index.html	49670	7c9bcbcabc1eacf6baf499e6e6b0c9309bd90132a42b881f9079c9be4db4e138	https://713maker.com/en/best-sales	2026-12-24T18:12:21Z	the shop
 en/best-sales@p=2/README.md	7162	11442c90f94e04fd35756060f9e3c9635b1581bf6044d756ddf03293fb3b0509	-	-	made from the page
@@ -77,7 +77,7 @@ en/content/4-about-us/README.md	1496	e103ea190dcac6e5adb4df4f45400d64138d55b99c8
 en/content/4-about-us/index.html	18215	c6b7da76f4fce246a56ff3f169a5b9509acb28dc3daefafae75bb6e6bf456f7a	https://713maker.com/en/content/4-about-us	2026-12-24T17:29:20Z	the shop
 en/content/5-Our-services/README.md	1899	2576374869fdc9604f935626d66ff47e1b4c3e31070290a434790b437416bd56	-	-	made from the page
 en/content/5-Our-services/index.html	18933	ec3f9ae4ce8ead6023b9536e12a95bc87e2a357be6ab035346880e59143908eb	https://713maker.com/en/content/5-Our-services	2026-12-24T18:00:03Z	the shop
-en/content/category/1-home/README.md	395	e77fdf20702ced51da692a40474106680c14ca55e220f9caa06159a2e54328d6	-	-	made from the page
+en/content/category/1-home/README.md	389	c6521815b6075cf430dd4a8896d2661a567ecbce98dea261b648d8f2fdd9d3fb	-	-	made from the page
 en/content/category/1-home/index.html	16939	d6cb4b74b76a94e4356dcee7b03f01b7f7816064f131391a6c25c715775a3336	https://713maker.com/en/content/category/1-home	2026-12-24T17:29:05Z	the shop
 en/custom-work/138-rfq/README.md	2479	b9e1666d0fdd589f978543f9aa2872b7f15356f72fc1f9493de5171f7ce1be78	-	-	made from the page
 en/custom-work/138-rfq/index.html	33688	f0f396af3e81a279b50335df130f060bd47e51cda787606f1626322076a8d9cc	https://713maker.com/en/custom-work/138-rfq.html	2026-12-24T17:59:52Z	the shop
@@ -148,7 +148,7 @@ en/hardware/165-m20-individual-washers/index.html	33268	de1a8799c2c122100bb9aa26
 en/home/97-product-customization/README.md	931	561604de569ee022e006417dcdf0dc9fbd0ad99a3f30200d4640e9fe230b363b	-	-	made from the page
 en/home/97-product-customization/index.html	32195	b5e6ed6ff82e4ec24d740e9ea6c6c79220ad8b54ad8b4d282ac42093cf082ab7	https://713maker.com/en/home/97-product-customization.html	2026-12-24T18:12:26Z	the shop
 en/index.html	57383	679545fb4f6864a3e3501873ef089b3a138e3d387d5fe3ca44cc0ea092a09f34	https://713maker.com/en/	2026-12-24T17:23:58Z	the shop
-en/index.php/README.md	8659	e0404078d4ffc01a7b8e9f3220be44c103a181761f98804faadeda3137e5cee3	-	-	made from the page
+en/index.php/README.md	8658	94b18d47c90b8cfe717b5167a069f14db3d0ace6f1ef503515ca15dc91f2a47b	-	-	made from the page
 en/index.php/index.html	57797	4643a726c49e1aa7e72925b0d8f48653d24e25dd34e4ac2e0e582cee8c1ad353	https://713maker.com/en/index.php	2026-12-24T18:04:23Z	the shop
 en/jubilee/100-jubilee-magnetic-heated-bed/README.md	6761	f76d19eee5b3a8955aabfa26d11bee3dfef278ebfc7584cbf94c75ad23855c28	-	-	made from the page
 en/jubilee/100-jubilee-magnetic-heated-bed/index.html	41456	d90c2423e84f71197a0998a2d2912339f2a2ce523dd3e79ad7cca9ddb5c00086	https://713maker.com/en/jubilee/100-jubilee-magnetic-heated-bed.html	2026-12-24T17:56:27Z	the shop
@@ -156,7 +156,7 @@ en/jubilee/96-jubilee-heated-bed/README.md	3612	4ec3186d17e22ba0ec3f24033db2108f
 en/jubilee/96-jubilee-heated-bed/index.html	37264	c36004fcf06dd991c8afeb09a8b6b295e1d1329c65b121110a5885fe01efe047	https://713maker.com/en/jubilee/96-jubilee-heated-bed.html	2026-12-24T17:56:36Z	the shop
 en/manufacturers/README.md	230	8cdce154cba66aa259ac4e879ccfb65851a04ed2c66493eeff4fd978d601dfbe	-	-	made from the page
 en/manufacturers/index.html	16541	756141873d818b01e3051a4aeeab6883831882c6aaaaa1a67b2dd3dc5e795918	https://713maker.com/en/manufacturers	2026-12-24T18:12:35Z	the shop
-en/module/ets_cfultimate/contact/README.md	7095	bc0105acc58bc7540658dc2ad8adb65a89b6c1fe842d594950e31fab2a16f885	-	-	made from the page
+en/module/ets_cfultimate/contact/README.md	7093	0e23b005ce225fc6c0ee87341778fd98a79c068c4494282f26ad47e38d6fe700	-	-	made from the page
 en/module/ets_cfultimate/contact/index.html	26325	0acf3fed6d142c643d6b7e6ebba0eb5c31dbaf3c2be04eabb192180a27d0d6ab	https://713maker.com/en/module/ets_cfultimate/contact	2026-12-24T18:13:42Z	the shop
 en/mosquito/112-mosquito-hot-end-se300-adapter/README.md	3603	ec0a10a6bb86e65f850ca46762a5bfc734bd22259440153ddf40f52110575743	-	-	made from the page
 en/mosquito/112-mosquito-hot-end-se300-adapter/index.html	37057	8550bc6b04b6cf6761ad4fd5825812237c459e917d4fba4a12101d8640e9d2b0	https://713maker.com/en/mosquito/112-mosquito-hot-end-se300-adapter.html	2026-12-24T17:45:18Z	the shop
@@ -164,9 +164,9 @@ en/mosquito/61-mosquito-hot-end-rostock-mount/README.md	3724	ba280586b65218dfbc5
 en/mosquito/61-mosquito-hot-end-rostock-mount/index.html	38630	84d04935fb993fccd0371a1d187cdc18d18575230453d3d4c25ecbd0690cfda6	https://713maker.com/en/mosquito/61-mosquito-hot-end-rostock-mount.html	2026-12-24T17:45:48Z	the shop
 en/mosquito/62-mosquito-hot-end-duet-smart-effector-adaptor/README.md	4033	57b0b818fc37441bddb1883b2e6f4423e4709bb4b61967c2232777b835ba0bd7	-	-	made from the page
 en/mosquito/62-mosquito-hot-end-duet-smart-effector-adaptor/index.html	37986	81c6d64e5466a7b2dace2683c0872e812a8e62c90c98db8948a23ed6e253bca6	https://713maker.com/en/mosquito/62-mosquito-hot-end-duet-smart-effector-adaptor.html	2026-12-24T17:44:42Z	the shop
-en/new-products/README.md	6839	7cb12e2cb36ace259ecf24c65b8ee73f57ec9b2e25ed09be57ee92c25de74a96	-	-	made from the page
+en/new-products/README.md	6837	c32f1c630d21e970465a6da81f7fc556baf32350ad2d15c6f408bb696489c0a8	-	-	made from the page
 en/new-products/index.html	25806	c8d126afaabf9aad5a648c5307a195eb740adec0d252f95bc6f23b34eb4d2fcd	https://713maker.com/en/new-products	2026-12-24T18:12:17Z	the shop
-en/prices-drop/README.md	1222	020712cb2df3154c5145242200f4409c5fd02e609cdb36c214afd2e7de6ab8e1	-	-	made from the page
+en/prices-drop/README.md	1221	e927aee164eb1d17697803ee4843472290d55f572fa4fab40e25e0b4334369c8	-	-	made from the page
 en/prices-drop/index.html	20812	f1872447032729f2ebbb27d7724881fc4c76d18d5d17ecf48fcd1fe9705373ea	https://713maker.com/en/prices-drop	2026-12-24T17:29:25Z	the shop
 en/railcore-/101-railcore-ii-300zl-halo-nema-23/README.md	3941	e46d98563a38ac5ed78cc9ef1a799e01a51dd763b444672cdda692773ff9d626	-	-	made from the page
 en/railcore-/101-railcore-ii-300zl-halo-nema-23/index.html	37169	7c96c279688f8e26780294525f11975a359812d8de58cd81177400449c145e04	https://713maker.com/en/railcore-/101-railcore-ii-300zl-halo-nema-23.html	2026-12-24T18:05:30Z	the shop
@@ -286,13 +286,13 @@ gb/12-rostock@p=2/README.md	3708	3f5123a5434a204b9555624b6ecf66b68da5406de60d7a6
 gb/12-rostock@p=2/index.html	36982	8fd452c4f1b62c6a43569bd5bd1ad6a5550eb2fdfd1f85b243244694eb7e6cfd	https://713maker.com/gb/12-rostock?p=2	2026-12-24T18:12:43Z	the shop
 gb/13-ft-5/README.md	5164	3fee44b3e6520ee0dd831086bcb893aee15f4b8ab889abd53ab61ce0cabe3ceb	-	-	made from the page
 gb/13-ft-5/index.html	44791	8438c3216a4f435a8f45debe9abbd9f5376855e42152b7431cd923309d90df3b	https://713maker.com/gb/13-ft-5	2026-12-24T18:00:53Z	the shop
-gb/14-railcore/README.md	6124	eb40f7f441857bf58e35314fbf47e9d66d0bd2c4890d6e0af38bbf3d0d0f9373	-	-	made from the page
+gb/14-railcore/README.md	6121	20c23a6b2165d942ccd92d4b4d62b150b943345ef397dce163d7a50307bd6ecc	-	-	made from the page
 gb/14-railcore/index.html	52536	31984c7d369219d9ff0d79923610ad187b0bf92ad4b47cfe3a9f478191b8dc6f	https://713maker.com/gb/14-railcore	2026-12-24T18:01:01Z	the shop
-gb/14-railcore@p=2/README.md	7883	c2ad420f68bfbaa8e5d9c0c9cbd5cd81edd12bd6ad9cd98c94a429d140714e4b	-	-	made from the page
+gb/14-railcore@p=2/README.md	7880	687f26d264f25588eb75bd6ae21530d8b002879104c8eab4e8b9126b6f67f5ac	-	-	made from the page
 gb/14-railcore@p=2/index.html	54580	41c939d357e1a0616c2119cd78394627a788ad9ed7521ac194db6bd1e795f186	https://713maker.com/gb/14-railcore?p=2	2026-12-24T18:12:47Z	the shop
-gb/14-railcore@p=3/README.md	9062	66c18c4d124d375cdefbf28f928502068c11685affd8d2b6adb0f071d82f14f1	-	-	made from the page
+gb/14-railcore@p=3/README.md	9059	76889c91d0fc377392ce4ce9ca9cffcd388ca34805e025dc0985c13c33d48676	-	-	made from the page
 gb/14-railcore@p=3/index.html	56591	6869eec339f58aacfcf6210874292b55d84beb9a3c4753fee7ea85caee856e07	https://713maker.com/gb/14-railcore?p=3	2026-12-24T18:12:52Z	the shop
-gb/14-railcore@p=4/README.md	3838	5566996c5d2b792596aecd7b2c613045a49cd1d9594f06ed1a8e798638386530	-	-	made from the page
+gb/14-railcore@p=4/README.md	3835	8822fe3656d76a571c7440fdeeb26be4880f7a40937adbbda38e53947450d95b	-	-	made from the page
 gb/14-railcore@p=4/index.html	36623	0422e1e4db80752e256eb087b477095df8e447a73e0b529797320a5908f430a7	https://713maker.com/gb/14-railcore?p=4	2026-12-24T18:12:56Z	the shop
 gb/16-railcore-ii-300zl/README.md	5002	543c23f9634eb458557580637a07f952d5367d30de9076a28c1bc6a53a8c5e0c	-	-	made from the page
 gb/16-railcore-ii-300zl/index.html	49834	08becbe047fa04a7a6300e39016939eefe4db84b4148352a27a59be30782265a	https://713maker.com/gb/16-railcore-ii-300zl	2026-12-24T18:01:07Z	the shop
@@ -316,7 +316,7 @@ gb/25-railcore-ii-300zlt@p=3/README.md	6683	aedb4fd2de8c0201795ef5f0ec3b85323508
 gb/25-railcore-ii-300zlt@p=3/index.html	49073	d98a577404dd57dd2cceb470a0491aa2b74d680ee9cb4e7be61780a8d6c1b9e9	https://713maker.com/gb/25-railcore-ii-300zlt?p=3	2026-12-24T18:13:13Z	the shop
 gb/26-jubilee/README.md	1471	726df335e7c82fe48e62531303a3ad31cc3d1709029daa26b3716827d8ee39d9	-	-	made from the page
 gb/26-jubilee/index.html	25149	f07607f85b810c40b9185bc9e57d56343dc8bc65cec69d9bf2bfa0483c82c1f7	https://713maker.com/gb/26-jubilee	2026-12-24T18:01:24Z	the shop
-gb/27-fiber-laser-accessories/README.md	3921	c07e11f3865a6180fb3fe8a867950a5f721079ee57264368d49dbe55f2296cce	-	-	made from the page
+gb/27-fiber-laser-accessories/README.md	3920	dc3f713a579ccb56692263cdef1c9304fd2fb10aa5cef1c0a9c5627bdb4b7702	-	-	made from the page
 gb/27-fiber-laser-accessories/index.html	38121	26157571389126cb8ebdeabd56923b58705e4fa9791902d8b144f61f3f0c9d78	https://713maker.com/gb/27-fiber-laser-accessories	2026-12-24T18:01:37Z	the shop
 gb/29-ft-6/README.md	766	af7acc0dd363eab3264ae0b5e1ad57bd0675d62a159e32c3ea6a114b281b82e2	-	-	made from the page
 gb/29-ft-6/index.html	24306	8268e4cf999309cd8886d3db83839e8bc6affe201782c35253aa4a9eb56cc80d	https://713maker.com/gb/29-ft-6	2026-12-24T18:00:57Z	the shop
@@ -328,7 +328,7 @@ gb/32-hardware/README.md	4937	5b4b2ea2505264d480fca35f1f48a0a12c5369db5960308301
 gb/32-hardware/index.html	48333	18cd01f42434fbedd285b9eec1bc98a76a98158aecedab07dd733c4a14347e32	https://713maker.com/gb/32-hardware	2026-12-24T18:01:41Z	the shop
 gb/33-custom-work/README.md	379	268beb4289ff70881a875ae407a8dad63dd502c5ccbb3e5e560e0c729f66627e	-	-	made from the page
 gb/33-custom-work/index.html	21673	5bc1022be3a7739fc94bed00e0e8299c71ff3849e883ebde43fc94e23cd2efce	https://713maker.com/gb/33-custom-work	2026-12-24T18:01:45Z	the shop
-gb/README.md	7994	924e0b524f0c2748521441ca85bf208564a8192bc7231977b04b0fd7ecd344ec	-	-	made from the page
+gb/README.md	7993	c7bc566bbc0aaf6add7e383bd04b47823f436df576996bf33a08bfec3fc91b27	-	-	made from the page
 gb/best-sales/README.md	6148	27c05ab7a3d96b1647ef5e61fb1fb7caebdfc04b340b48a3f29c686d87eaaac5	-	-	made from the page
 gb/best-sales/index.html	47815	6e9dc01984094d0fd57a292686319b49edd1455d8e2178ea93cad8d9f81c2c03	https://713maker.com/gb/best-sales	2026-12-24T18:13:30Z	the shop
 gb/best-sales@p=2/README.md	5677	0bfd71ca0c94a8d7c51e45114cdfbbbbee601a1ce70ab6d9a68d18b12b147c5c	-	-	made from the page
@@ -353,7 +353,7 @@ gb/content/4-about-us/README.md	1517	be47299e06584a798d8b1d35ce99654cb1b2235d30b
 gb/content/4-about-us/index.html	17711	8ce4551fb49a2b9e8e18c1ab6c8ac7019d7f81b983693349500338a9cbdc25ff	https://713maker.com/gb/content/4-about-us	2026-12-24T18:01:58Z	the shop
 gb/content/5-Our-services/README.md	1899	14af79e336c7ef8db6c4cd38c39524fa5a392a3864529df1e6df2625df87bb38	-	-	made from the page
 gb/content/5-Our-services/index.html	18447	58c75c769056aae383ed64dde3b398f7678d5d8d4e7e31e0bbed7ab074b783e2	https://713maker.com/gb/content/5-Our-services	2026-12-24T18:02:07Z	the shop
-gb/content/category/1-home/README.md	377	04d8db08dfad45b808f1fe09e05e6a3924235a8b29c65a766e7377b188363630	-	-	made from the page
+gb/content/category/1-home/README.md	371	f809e945977f93826ad21e987ea1eed3b61ac0cdbbdde870cb23fc0ac70c8db5	-	-	made from the page
 gb/content/category/1-home/index.html	16438	f0e4650bdcb1a3f56780cd4a061f9dfb2e97127ba77125f4d7e7769fb488ee99	https://713maker.com/gb/content/category/1-home	2026-12-24T18:01:49Z	the shop
 gb/custom-work/138-test/README.md	649	76b3481e107b4bc51c32a9a849232db0adcba2e0ce561a6ea72e200df5affe58	-	-	made from the page
 gb/custom-work/138-test/index.html	29849	a543f8fa87d5b854cc5b10d9dee9ca2b6a8bb76dff5f1392686999c694923b58	https://713maker.com/gb/custom-work/138-test.html	2026-12-24T17:59:56Z	the shop
@@ -424,7 +424,7 @@ gb/hardware/165-m20-individual-washers/index.html	30710	baa7b173a92c169e267fa780
 gb/home/97-product-customization/README.md	935	3aa1cc5aebd2bdb68b810df65cf855319c32a3dd4e00118f78a9b2b6810e2346	-	-	made from the page
 gb/home/97-product-customization/index.html	31101	769990e7a06664421a39843c94393ae5b17ce2183994973a1e539c0fb60b426e	https://713maker.com/gb/home/97-product-customization.html	2026-12-24T18:12:31Z	the shop
 gb/index.html	57633	b1bfa09a486238b501baa98b2b381e3f5cbbfc9eb693bd956244782ea0ec02aa	https://713maker.com/gb/	2026-12-24T17:26:34Z	the shop
-gb/index.php/README.md	8114	f5130cc05a5bdd83f9cc78edc55f41c3bcc28708b3749dd69d7b6aab6a1bca78	-	-	made from the page
+gb/index.php/README.md	8113	74a91d5c1cfb03d0b173e3e5cb08e1b7d52579cf9f8d5cc052c294700f74a065	-	-	made from the page
 gb/index.php/index.html	58050	def0fa2d4c6d2d15693019d49e34ce1f74c8ec2ca03ad139018f0374a9e1e44a	https://713maker.com/gb/index.php	2026-12-24T18:04:27Z	the shop
 gb/jubilee/100-jubilee-magnetic-heated-bed/README.md	6512	3a700815758a2b8d6da457a8dcc711df070454eacfe8a0b057316d330e15750c	-	-	made from the page
 gb/jubilee/100-jubilee-magnetic-heated-bed/index.html	39577	7fe2eace0642a5daecfdc068981689055259531f2d0742d3c565663890362997	https://713maker.com/gb/jubilee/100-jubilee-magnetic-heated-bed.html	2026-12-24T17:56:45Z	the shop
@@ -432,7 +432,7 @@ gb/jubilee/96-jubilee-heated-bed/README.md	3244	94e436866abc93e2f69c556b8152b4e3
 gb/jubilee/96-jubilee-heated-bed/index.html	35360	809ae309852c91ac5bbaa6d0477a0eeb096b32c6b8d81a09d140893f47be2999	https://713maker.com/gb/jubilee/96-jubilee-heated-bed.html	2026-12-24T17:56:49Z	the shop
 gb/manufacturers/README.md	230	7e4a17a00417b4dbc1d8f0a107d26cda9d5994ac6beb5788aa0c942203bfede5	-	-	made from the page
 gb/manufacturers/index.html	16052	2cbde88fd4b41578244b994aca36187226f0f4a837eb7e2558dbc50a4a4601cc	https://713maker.com/gb/manufacturers	2026-12-24T18:13:34Z	the shop
-gb/module/ets_cfultimate/contact/README.md	6387	adc261698533973224e396c300a81d9d479778d099b3bbc3246568958fa21539	-	-	made from the page
+gb/module/ets_cfultimate/contact/README.md	6380	8c33b474f2c169e755da2b3a72596463f9b9433d4ca4f8ee0c3d87a9288b42e5	-	-	made from the page
 gb/module/ets_cfultimate/contact/index.html	25073	fc8fdfa8ea1eb643bc1684115baaa0582d5dfcecb19f918a2cafeb5243b82b1e	https://713maker.com/gb/module/ets_cfultimate/contact	2026-12-24T18:02:37Z	the shop
 gb/mosquito/112-mosquito-hot-end-se300-adapter/README.md	3607	77ab5e77d6e76a78a71926a1d97f4ab040d8433f67dea0ddd77c69a0fd669aa7	-	-	made from the page
 gb/mosquito/112-mosquito-hot-end-se300-adapter/index.html	35925	ecb1500722f2e251851a1810e3089b1c43361f53fb86a25fbcc1d492d31d208a	https://713maker.com/gb/mosquito/112-mosquito-hot-end-se300-adapter.html	2026-12-24T17:46:50Z	the shop
@@ -440,9 +440,9 @@ gb/mosquito/61-mosquito-hot-end-rostock-mount/README.md	3730	b608315f14f4a992c8a
 gb/mosquito/61-mosquito-hot-end-rostock-mount/index.html	37540	a08e098f6d28d8bd61a2b0210c456b68c4d0e26dcfe32077e2c89903c21f89bf	https://713maker.com/gb/mosquito/61-mosquito-hot-end-rostock-mount.html	2026-12-24T17:47:03Z	the shop
 gb/mosquito/62-mosquito-hot-end-duet-smart-effector-adaptor/README.md	4034	6dcedccfd8918fcba5a57270c225eca3fec18cedc79c8bc30eb3f5bd45eceebd	-	-	made from the page
 gb/mosquito/62-mosquito-hot-end-duet-smart-effector-adaptor/index.html	36918	2f94fe066a252f41f34f0e5eb9046c694f4caab15cfa97611c34dde0772919bb	https://713maker.com/gb/mosquito/62-mosquito-hot-end-duet-smart-effector-adaptor.html	2026-12-24T17:43:21Z	the shop
-gb/new-products/README.md	6227	a9dc8750ad51d2598c61c8cca179b0e879e6b36ed496980f718319a22404ea4f	-	-	made from the page
+gb/new-products/README.md	6220	aff60c966d98610fa8e59a0420a5d28fb3d1dc12c8db4e517b00662b9717e949	-	-	made from the page
 gb/new-products/index.html	24636	c5a9102d4f61e6c920a228d13a5c4651df16dd504e0fb001606afe463e0456fe	https://713maker.com/gb/new-products	2026-12-24T18:13:26Z	the shop
-gb/prices-drop/README.md	865	0e1a1dd6397e650c024ce0cbf73f37e9fa257e9ae36b8193032a0c2a638bed42	-	-	made from the page
+gb/prices-drop/README.md	864	9cc566340902cb9f8bfb419fe0417d3740674bbe86890f466eaeaefabf829b56	-	-	made from the page
 gb/prices-drop/index.html	19959	333249bbded2b291379dae08ff49aeca928be5d5a01b863b73207977dadb1f9f	https://713maker.com/gb/prices-drop	2026-12-24T18:02:03Z	the shop
 gb/railcore-ii-250zl/65-railcore-ii-250-zl-heated-bed/README.md	2999	c34187e04b54a49c99d22da6245fc01a6380c03d08fb2643f5b5741832344bed	-	-	made from the page
 gb/railcore-ii-250zl/65-railcore-ii-250-zl-heated-bed/index.html	35274	e6699fdff1a12b2094b2ed8f74b42ccf911a4ebeea007b7afa59a2df470122fa	https://713maker.com/gb/railcore-ii-250zl/65-railcore-ii-250-zl-heated-bed.html	2026-12-24T18:10:03Z	the shop
@@ -554,8 +554,10 @@ gb/rostock/68-rostock-v6-threaded-heatsink-mount-kit/README.md	3363	46fb8c8ead16
 gb/rostock/68-rostock-v6-threaded-heatsink-mount-kit/index.html	36322	d0b833cd6d7315b655fd171fca6e66bddb5c2cbcf7d0de69e8d1804a995bba6c	https://713maker.com/gb/rostock/68-rostock-v6-threaded-heatsink-mount-kit.html	2026-12-24T17:46:59Z	the shop
 gb/rostock/84-delta-full-metal-kit-h2/README.md	4476	7b4f7899f14d13e7e11cec90ae6f1a4eff6d551ff83a8839e41ed6dd9f4e567f	-	-	made from the page
 gb/rostock/84-delta-full-metal-kit-h2/index.html	37569	2d0e86df44e719b546ebb237e08c8755a9cb464f4b25fb351c6ffc32c54e327f	https://713maker.com/gb/rostock/84-delta-full-metal-kit-h2.html	2026-12-24T17:42:28Z	the shop
-gb/sitemap/README.md	5470	ded6c65d2b7916e2da3baf04631d7b7f63de16087cafe25fb0b98fe3a18434be	-	-	made from the page
+gb/sitemap/README.md	5465	2cda03efc0b1f961e33be6bf765cd6064831f1678d24dcf73dfef414063fd35b	-	-	made from the page
 gb/sitemap/index.html	31642	b5499046168367b227cc5ca93f9630ffe0b73ab7c61dbb016be7059cb25dd88d	https://713maker.com/gb/sitemap	2026-12-24T18:02:11Z	the shop
+gone-from-the-shop/bearing mount body R3 sinlge sided R3.5 foot R3.STL	388784	e4f40d0d28bb59554b8825af6c9bc5aecf51dd673199da9f1fc8de26ad9c13be	http://713maker.com:80/bearing%20mount%20body%20R3%20sinlge%20sided%20R3.5%20foot%20R3.STL	20160116044121	Wayback Machine
+gone-from-the-shop/dial indicator holder e3d mount R3 flats 6.5.STL	43084	481f2a1e131440b8af02b3074bf6254411faa6fd44b25aa1d2c60edda7ae3355	http://www.713maker.com:80/dial%20indicator%20holder%20e3d%20mount%20R3%20flats%206.5.STL	20160727084634	Wayback Machine
 img/713makercom-logo-1526427983.jpg	8608	c7306e3d66869a50874268964b6d8da691886500819b4b2e29bdbf6dfe83ead0	https://713maker.com/img/713makercom-logo-1526427983.jpg	2026-12-24T17:24:48Z	the shop
 img/cms/DJI_0775-4.jpg	53647	ae5e82a4effa053c9ce21464f85b3d4fcef03347c87342e4b80a84501a3ba881	https://713maker.com/img/cms/DJI_0775-4.jpg	2026-12-24T17:29:24Z	the shop
 img/favicon.ico	15406	63ee8322d350cfe4f3a5e1fc168ffe85516fd9893c75c333b08ad39aadba71bf	https://713maker.com/img/favicon.ico	2026-12-24T17:24:02Z	the shop
