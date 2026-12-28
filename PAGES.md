@@ -284,6 +284,10 @@
 - [H2 Delta - full metal kit - 713maker.com](gb/rostock/84-delta-full-metal-kit-h2/README.md)
 - [Sitemap - 713maker.com](gb/sitemap/README.md)
 
+## gone-from-the-shop
+
+- [One moment, please...](gone-from-the-shop/en/euclid/euclid-probe-dock/README.md)
+
 ## Home
 
 - [713maker.com](HOME.md)

@@ -60,7 +60,7 @@ You may also purchase Euclid probe wire harness **[here](https://713maker.com/en
 
 You may also purchase the RailCore full metal Euclid probe mount [**here**](https://713maker.com/en/euclid/euclid-probe-mount).
 
-You may also purchase the RailCore full metal Euclid probe dock **[here](https://713maker.com/en/euclid/euclid-probe-dock)**.
+You may also purchase the RailCore full metal Euclid probe dock **[here](../../../gone-from-the-shop/en/euclid/euclid-probe-dock/README.md)**.
 
 ### Reviews
 
